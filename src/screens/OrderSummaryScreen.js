@@ -1,8 +1,7 @@
 // screens/OrderSummaryScreen.js
 import React, { useState } from "react";
 import { useCart } from "../context/CartContext";
-// Switch to firestoreService for live Firebase:
-import { placeOrder } from "../data/mockFirebase";
+import { placeOrder } from "../data/firestoreService";
 
 const s = {
   headerPad: { padding: "52px 20px 16px" },

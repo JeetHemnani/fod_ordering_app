@@ -1,10 +1,10 @@
-# 🍽️ FeastFlow — Food Ordering App
+#  FeastFlow — Food Ordering App
 
 A premium, mobile-first food ordering application built with **React 18**. Features a sleek dark-themed UI, real-time cart management, category filtering, search, and a full checkout flow with order confirmation.
 
 ![Menu Screen](screenshots/Screenshot%202026-04-15%20at%2012.03.10%20PM.png)
 
-## ✨ Features
+## Features
 
 - **Browse Menu** — View food items with ratings, prep time, calories & badges
 - **Category Filtering** — Filter by Pizza, Burgers, Pasta, Salads, etc.
@@ -16,7 +16,7 @@ A premium, mobile-first food ordering application built with **React 18**. Featu
 - **Loading Skeletons** — Smooth shimmer effect while data loads
 - **Animations** — Fade-in, slide-up micro-animations using CSS keyframes
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Purpose |
 |------------|---------|
@@ -27,7 +27,7 @@ A premium, mobile-first food ordering application built with **React 18**. Featu
 | **CSS Variables** | Design system / theming |
 | **Google Fonts** | Sora (display) + Nunito (body) typography |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 food-ordering-app/
@@ -63,7 +63,7 @@ food-ordering-app/
 └── .gitignore
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v16 or higher)
@@ -81,8 +81,6 @@ npm install
 # Start development server
 npm start
 ```
-
-The app will open at **http://localhost:3000**
 
 ### Using Real Firebase (Optional)
 
@@ -103,18 +101,14 @@ By default, the app uses a **mock data layer** (`mockFirebase.js`) so it works w
 5. Switch imports in `src/hooks/useMenuItems.js` and `src/screens/OrderSummaryScreen.js` from `mockFirebase` to `firestoreService`
 6. Seed the database: `npm run seed`
 
-## 📸 Screenshots
+##  Screenshots
 
 | Menu | Cart | Order Confirmation |
 |------|------|--------------------|
 | ![Menu](screenshots/Screenshot%202026-04-15%20at%2012.03.10%20PM.png) | ![Cart](screenshots/Screenshot%202026-04-15%20at%2012.03.36%20PM.png) | ![Order](screenshots/Screenshot%202026-04-15%20at%2012.03.51%20PM.png) |
 
-## 📝 Notes
+## Notes
 
 - User name and delivery address shown in the app are **demo/placeholder data** for presentation purposes
 - The app is designed as a **mobile-first** UI — on desktop it renders inside a simulated phone frame (430 × 932px)
 - Payment method shown is a **dummy Visa card** for demo purposes; no real payments are processed
-
-## 📄 License
-
-This project was built as an internship project.

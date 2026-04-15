@@ -1,7 +1,6 @@
 // useMenuItems.js
 import { useState, useEffect } from "react";
-// Switch this import to "../data/firestoreService" for live Firebase:
-import { subscribeToMenuItems } from "../data/mockFirebase";
+import { subscribeToMenuItems } from "../data/firestoreService";
 
 export function useMenuItems() {
   const [items, setItems] = useState([]);
